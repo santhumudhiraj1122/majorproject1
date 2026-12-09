@@ -1,0 +1,28 @@
+AI-Powered DevSecOps Vulnerability Scanner
+Abstract
+Submitted by:
+Dasari Jayanth – 111724043025
+Maskuri Srishanth – 111724043033
+The AI-Powered DevSecOps Vulnerability Scanner is an intelligent security automation system
+designed to identify, analyse, classify, and prioritise security vulnerabilities throughout the Software
+Development Life Cycle (SDLC). As modern applications are released faster and depend heavily on
+third-party libraries and containerised environments, manual security testing has become slow,
+inconsistent, and difficult to scale, often leaving critical flaws undetected until late in development.
+Unlike traditional scanning tools that rely on static signatures and predefined rules, this platform
+combines Artificial Intelligence, Machine Learning, and DevSecOps practices to unify open-source
+security tools into a single workflow: SonarQube for static application security testing, Trivy for
+dependency and container image scanning, and OWASP ZAP for dynamic web application testing.
+The results from these tools are collected and brought into a common format, removing the need to
+review separate reports. Python-based Machine Learning models, including Random Forest, Decision
+Tree, and Logistic Regression, analyse the scan outputs to classify vulnerabilities by severity and
+historical patterns while predicting potential risk levels, which helps reduce false positives and allows
+development teams to focus on the most serious issues first. For continuous automation, the system
+integrates with CI/CD pipelines via Jenkins or GitHub Actions to trigger scans automatically whenever
+code is pushed to GitHub, ensuring that security checks become a routine part of every build rather
+than a separate, late-stage activity. It relies on Docker for consistent containerisation, so the scanning
+environment behaves the same way across development, testing, and deployment stages. A Flask
+backend with a web-based dashboard presents vulnerability statistics, risk classifications, prioritised
+security reports, and actionable remediation recommendations in a clear and accessible form. By
+embedding Machine Learning into automated DevSecOps workflows, the solution reduces manual
+security testing effort, enhances threat detection and prioritisation, shortens the time between
+discovering and fixing vulnerabilities, and supports scalable, secure application deployment.

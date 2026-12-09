@@ -1,0 +1,23 @@
+[
+  {
+    "scanner": "SonarQube",
+    "title": "SQL Injection",
+    "severity": "CRITICAL",
+    "description": "User-controlled input may reach a SQL query.",
+    "remediation": "Use parameterized queries and validate input."
+  },
+  {
+    "scanner": "Trivy",
+    "title": "CVE-2024-21617",
+    "severity": "HIGH",
+    "description": "A vulnerable dependency is present in the container.",
+    "remediation": "Upgrade the affected package to a patched version."
+  },
+  {
+    "scanner": "OWASP ZAP",
+    "title": "Missing Security Headers",
+    "severity": "MEDIUM",
+    "description": "Security headers are missing from application responses.",
+    "remediation": "Add CSP, X-Frame-Options, and HSTS headers."
+  }
+]
